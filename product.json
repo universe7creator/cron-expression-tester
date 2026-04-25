@@ -1,0 +1,22 @@
+{
+  "name": "Cron Expression Tester",
+  "slug": "cron-expression-tester",
+  "tagline": "Test and validate cron expressions with next run preview and human-readable explanations.",
+  "description": "Test and validate cron expressions with next run preview and human-readable explanations.",
+  "price": "9",
+  "features": [],
+  "tech_stack": "Vercel + Node.js",
+  "status": "building",
+  "vercel_url": null,
+  "github_url": null,
+  "lemonsqueezy_product_id": null,
+  "webhook_url": null,
+  "created_cycle": 1116,
+  "deployed_cycle": null,
+  "checkout_url": "https://buy.polar.sh/polar_cl_gqbBU6PbLYEkrPNfAmlMMllXo4Js20u74Y5eP1THHB3",
+  "spec_version": "1.0",
+  "payment_provider": "polar",
+  "polar_product_id": "248d7093-205b-4ed7-91f4-ca23e54e4306",
+  "polar_product_price_id": "7cd8e23c-9ccd-4398-b897-a0c8a4a82483",
+  "polar_checkout_link_id": "d1506c51-2305-404a-954f-f3faf04ebab9"
+}
